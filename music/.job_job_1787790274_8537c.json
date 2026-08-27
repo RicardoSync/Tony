@@ -1,0 +1,19 @@
+{
+    "status": "error",
+    "job_id": "job_1787790274_8537c",
+    "url": "https:\/\/www.youtube.com\/watch?v=zX97F9ar2eY",
+    "is_playlist": false,
+    "playlist_title": "Playlist YouTube",
+    "current_item": 1,
+    "total_items": 1,
+    "completed_count": 0,
+    "last_completed_track": "",
+    "current_track_title": "C-Kan - Pozole (Video Oficial).es-orig",
+    "item_progress": 0,
+    "overall_progress": 0,
+    "speed": "0 B\/s",
+    "eta": "--:--",
+    "message": "Ocurrió un error al procesar la descarga.",
+    "details": "[download]    7.00KiB at  Unknown B\/s (00:00:00)\n[download]   15.00KiB at   11.76MiB\/s (00:00:00)\n[download]   31.00KiB at   13.09MiB\/s (00:00:00)\n[download]   38.01KiB at   12.84MiB\/s (00:00:00)\n[download] 100% of   38.01KiB in 00:00:00 at 525.44KiB\/s\n[info] Writing video subtitles to: \/var\/www\/html\/Tony\/api\/..\/music\/C-Kan - Pozole (Video Oficial).en.vtt\nWARNING: The extractor specified to use impersonation for this download, but no impersonate target is available. If you encounter errors, then see  https:\/\/github.com\/yt-dlp\/yt-dlp#impersonation  for information on installing the required dependencies\nERROR: Unable to download video subtitles for 'en': HTTP Error 429: Too Many Requests",
+    "timestamp": 1787790278.600634
+}

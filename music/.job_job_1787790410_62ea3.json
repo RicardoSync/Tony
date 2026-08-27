@@ -1,0 +1,19 @@
+{
+    "status": "success",
+    "job_id": "job_1787790410_62ea3",
+    "url": "https:\/\/www.youtube.com\/watch?v=S58gKtKfrKM",
+    "is_playlist": false,
+    "playlist_title": "Playlist YouTube",
+    "current_item": 1,
+    "total_items": 1,
+    "completed_count": 4,
+    "last_completed_track": "Bien Pata - Cartel de Santa  ｜ @elcarteldesantatv",
+    "current_track_title": "¡Proceso finalizado!",
+    "item_progress": 100,
+    "overall_progress": 100,
+    "speed": "COMPLETO",
+    "eta": "00:00",
+    "message": "¡Descarga finalizada con éxito! 4 pista(s) procesada(s).",
+    "log": "[download]  95.1% of    4.58MiB at  297.77KiB\/s ETA 00:00\n[download]  97.4% of    4.58MiB at  292.16KiB\/s ETA 00:00\n[download] 100.0% of    4.58MiB at  283.32KiB\/s ETA 00:00\n[download] 100% of    4.58MiB in 00:00:16 at 278.48KiB\/s\n[ExtractAudio] Destination: \/var\/www\/html\/Tony\/api\/..\/music\/Bien Pata - Cartel de Santa  ｜ @elcarteldesantatv.mp3\nDeleting original file \/var\/www\/html\/Tony\/api\/..\/music\/Bien Pata - Cartel de Santa  ｜ @elcarteldesantatv.webm (pass -k to keep)",
+    "timestamp": 1787790434.917844
+}
